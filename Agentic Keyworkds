@@ -1,0 +1,72 @@
+Token
+Tokenization
+Tokenizer
+RAG - Retrieval Augmented Generative 
+
+BERT
+        -Encoder based models - Machine translation
+GPT
+        -Decoder based models  - Generation of content - text/code
+
+T5    -Encoder and Decoder - 
+
+LLM - Large Language Model
+SLM - 
+VLM -
+context
+Input tokens
+Output tokens
+Inference speed
+
+Context window - Run time memmory - (RAM)
+Hallucination
+
+GPT-6 astra - context window size - 1M tokens
+Compaction
+
+
+LLM - GPT 6, Claude, Gemini, Lllama, Grok, Deepseek  R1, Qwen, Gemma
+Agents  - Codex, Claude code, Antigravity, Muse spark, Grok Bot, Deepseek Harness,
+            - Skills, Task, Persona, Tools, Memmory/state, Plugins (workflow)
+
+API/MCP - MCP Server, MCP Client - example: github API server (MCP server), VS Code agent(MCP Client)
+
+
+Use Cases:
+    - Coding
+    - Generation of content like images, Videos, 
+    - Documentaion, 
+    - Research
+    - Automation ( Workflows, Process) - Feedback from customer, Production bugs 
+    - Bug triaging, Onboarding a new resource
+    - Assistants - Research, translations, Problem solving, mentoring, Guiding
+
+Agentic Era
+
+Agentic Teams:
+    - Software Development team - Business Analyst, Architect, Developer, Tester, Manger (Orchestrator)
+    - Social media posting team - Research Agent, Summary Agent, Reviewer Agent, Writer Agent, Publisher Agent
+    - Research team - Researcher, Analyser
+    - Production triage of tickets - Pickup agent, Reviewer, Investigator, Router
+
+Agentic Workflows: 
+    - Sequential
+    - Parallel
+    - Hybrid
+
+Agentic Framewroks:
+   - CrewAI
+   - Claude Agent SDK
+   - Google ADK
+   - Langchain, Langraph, Langsmith, Langflow
+
+E-COMMERCE - Agentic application
+Modules:
+    Products - Agent
+    Inventory - Agent
+    Search - Agent
+    Payment - Agent
+    Cart management - Agent
+    Reports - Agent
+
+    Workflow - Create products, Search products, Select product, cart management, Payment workflow
